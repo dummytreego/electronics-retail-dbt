@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: electronics
+    database: DB_WENYI
+    schema: PUBLIC
+    tables:
+      - name: electronics_transactions
+        description: "Raw electronics retailer transaction data for 2024"
